@@ -1,0 +1,14 @@
+C:\Users\t.giovacchini\Documents\projet\C#\combat\Combat\Combat\bin\Debug\net10.0\Combat.exe
+C:\Users\t.giovacchini\Documents\projet\C#\combat\Combat\Combat\bin\Debug\net10.0\Combat.deps.json
+C:\Users\t.giovacchini\Documents\projet\C#\combat\Combat\Combat\bin\Debug\net10.0\Combat.runtimeconfig.json
+C:\Users\t.giovacchini\Documents\projet\C#\combat\Combat\Combat\bin\Debug\net10.0\Combat.dll
+C:\Users\t.giovacchini\Documents\projet\C#\combat\Combat\Combat\bin\Debug\net10.0\Combat.pdb
+C:\Users\t.giovacchini\Documents\projet\C#\combat\Combat\Combat\obj\Debug\net10.0\Combat.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\t.giovacchini\Documents\projet\C#\combat\Combat\Combat\obj\Debug\net10.0\Combat.AssemblyInfoInputs.cache
+C:\Users\t.giovacchini\Documents\projet\C#\combat\Combat\Combat\obj\Debug\net10.0\Combat.AssemblyInfo.cs
+C:\Users\t.giovacchini\Documents\projet\C#\combat\Combat\Combat\obj\Debug\net10.0\Combat.csproj.CoreCompileInputs.cache
+C:\Users\t.giovacchini\Documents\projet\C#\combat\Combat\Combat\obj\Debug\net10.0\Combat.dll
+C:\Users\t.giovacchini\Documents\projet\C#\combat\Combat\Combat\obj\Debug\net10.0\refint\Combat.dll
+C:\Users\t.giovacchini\Documents\projet\C#\combat\Combat\Combat\obj\Debug\net10.0\Combat.pdb
+C:\Users\t.giovacchini\Documents\projet\C#\combat\Combat\Combat\obj\Debug\net10.0\Combat.genruntimeconfig.cache
+C:\Users\t.giovacchini\Documents\projet\C#\combat\Combat\Combat\obj\Debug\net10.0\ref\Combat.dll
