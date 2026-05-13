@@ -17,4 +17,12 @@ namespace Combat
         Eau,
         Plante,
     }
+
+    public enum Etat
+    {
+        Defaut = 0,
+        Attaque = 1,
+        Cooldown = 2,
+        Echec = 3,
+    }
 }

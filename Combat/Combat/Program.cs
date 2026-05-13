@@ -5,10 +5,12 @@ using System.Runtime.InteropServices;
 using System.Threading;
 class Program
 {
+
     static void Main(string[] args)
     {
         Intro n1 = new Intro(1);
         Intro n2 = new Intro(2);
+        
 
         n1.Debut();
         n2.Debut();
@@ -55,31 +57,31 @@ class Program
 
      //  ConsoleColor r = ConsoleColor.Red;
 
-        if (p1.Getetat() !=0||p2.Getetat()!=0)
+        if (p1.Getetat() !=Combat.Etat.Defaut||p2.Getetat()!= Combat.Etat.Defaut)
         {
-            if (p1.Getetat() == 1|| p1.Getetat() == 2)
+            if (p1.Getetat() == Etat.Attaque|| p1.Getetat() == Etat.Cooldown)
             {
                 Console.ForegroundColor = ConsoleColor.Red;
                 p1.Affichage();
                 Console.ForegroundColor = ConsoleColor.White;
                 p2.Affichage();
 
-                if (p1.Getetat() != 2)
+                if (p1.Getetat() != Etat.Cooldown)
                 {
-                    p1.Etat(0);
+                    p1.Etat(Etat.Defaut);
                 }
             }
     
-            else if (p2.Getetat() == 1|| p2.Getetat() == 2)
+            else if (p2.Getetat() == Etat.Attaque|| p2.Getetat() == Etat.Cooldown)
             {
                 p1.Affichage();
                 Console.ForegroundColor = ConsoleColor.Red;
                 p2.Affichage();
                 Console.ForegroundColor = ConsoleColor.White;
 
-                if(p2.Getetat()!=2)
+                if(p2.Getetat()!=Etat.Cooldown)
                 {
-                    p2.Etat(0);
+                    p2.Etat(Etat.Defaut);
                 }
                     
             }
@@ -135,7 +137,7 @@ class Program
             {
                 Tour(tour);
 
-                if(p1.Getetat()==2)
+                if(p1.Getetat()==Etat.Cooldown)
                 {
                     p2.AffSpe(p1);
                 }
@@ -151,7 +153,7 @@ class Program
             {
                 Tour(tour);
 
-                if (p2.Getetat() == 2)
+                if (p2.Getetat() == Etat.Cooldown)
                 {
                     p1.AffSpe(p2);
                 }
@@ -179,14 +181,14 @@ class Program
     {
         if (t == 0)
         {
-            Console.ForegroundColor = ConsoleColor.Cyan;
+            Console.ForegroundColor = ConsoleColor.Yellow;
             Console.Write("Joueur 1");
             Console.ForegroundColor = ConsoleColor.White;
         }
 
         else
         {
-            Console.ForegroundColor = ConsoleColor.Green;
+            Console.ForegroundColor = ConsoleColor.Cyan;
             Console.Write("Joueur 2");
             Console.ForegroundColor = ConsoleColor.White;
         }
